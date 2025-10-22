@@ -1,0 +1,37 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Custom */
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff; /* Optional: ensures white app background */
+  color: #333333; /* <-- Dark gray text for contrast */
+}
+
+.profile-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.profile-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  color: #333333; /* <-- Make sure card text is dark */
+  text-align: left;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
